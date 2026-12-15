@@ -124,6 +124,22 @@
 
   /* resources */
   #resources { background:var(--cream); }
+  .lst-head { margin-top:44px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  .lst-head h3 { margin:0; font-family:Georgia,serif; font-size:26px; color:var(--navy); }
+  .lst-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; margin-top:18px; }
+  @media (max-width:980px) { .lst-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (max-width:560px) { .lst-grid { grid-template-columns:1fr; } }
+  .lst-card { display:block; background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; text-decoration:none; color:var(--ink); transition:transform .15s, box-shadow .15s; }
+  .lst-card:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(11,31,58,.12); }
+  .lst-photo { position:relative; aspect-ratio:4/3; background:var(--cream) center/cover no-repeat; }
+  .lst-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+  .lst-badge { position:absolute; top:12px; left:12px; background:var(--burg); color:#fff; font-size:13px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:5px 10px; border-radius:999px; }
+  .lst-badge.pending { background:var(--gold); color:var(--navy); }
+  .lst-body { padding:18px 20px 20px; }
+  .lst-price { font-family:Georgia,serif; font-size:26px; color:var(--navy); font-weight:700; }
+  .lst-addr { margin:4px 0 8px; font-weight:600; }
+  .lst-facts { font-size:15px; color:var(--muted); }
+  .lst-mls { margin-top:10px; font-size:12px; color:var(--muted); }
   .res-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; }
   @media (max-width:980px) { .res-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
   @media (max-width:560px) { .res-grid { grid-template-columns:1fr; } }
@@ -262,6 +278,33 @@
         </ul>
         <a class="btn btn-gold" href="#contact" data-es="Hablemos">Let's talk</a>
       </div>
+    </div>
+    <div class="wrap">
+      <div class="lst-head">
+        <h3 data-es="Nuestras propiedades en venta">Our listings</h3>
+        <a class="btn btn-line" href="https://teamgomezrosillo.sites.c21.homes/listings/my-active-listings/" target="_blank" rel="noopener" data-es="Ver todas nuestras propiedades">See all our listings</a>
+      </div>
+      <div class="lst-grid">
+        <a class="lst-card" href="https://teamgomezrosillo.sites.c21.homes/listing/CA/Whittier/13287-Helmer-Drive-90602/233804457" target="_blank" rel="noopener">
+          <div class="lst-photo"><img src="https://i12.moxi.onl/img-pr-002338/mrm/b408f61689914f6f3a56cf96c5296160ed7a96c4/1_5_gallery.jpg" alt="13287 Helmer Drive, Whittier" loading="lazy"><span class="lst-badge" data-es="En venta">For sale</span></div>
+          <div class="lst-body">
+            <div class="lst-price">$1,174,995</div>
+            <div class="lst-addr">13287 Helmer Drive, Whittier, CA 90602</div>
+            <div class="lst-facts" data-es="5 recámaras · 3 baños · 1,900 pies² · Casa con unidad adicional">5 bed · 3 bath · 1,900 sq ft · Home with an additional unit</div>
+            <div class="lst-mls">MLS# DW26200520 · DW26213315 · CRMLS</div>
+          </div>
+        </a>
+        <a class="lst-card" href="https://teamgomezrosillo.sites.c21.homes/listing/CA/Bellflower/13927-Bergen-Avenue-90706/236567846" target="_blank" rel="noopener">
+          <div class="lst-photo"><img src="https://i12.moxi.onl/img-pr-002365/mrm/f87e4d4337e082bfa506a6d8fbffde0bc575f1d9/1_4_gallery.jpg" alt="13927 Bergen Avenue, Bellflower" loading="lazy"><span class="lst-badge pending" data-es="Pendiente">Pending</span></div>
+          <div class="lst-body">
+            <div class="lst-price">$890,000</div>
+            <div class="lst-addr">13927 Bergen Avenue, Bellflower, CA 90706</div>
+            <div class="lst-facts" data-es="3 recámaras · 2 baños · 1,578 pies² · Casa unifamiliar">3 bed · 2 bath · 1,578 sq ft · Single-family home</div>
+            <div class="lst-mls">MLS# DW26239964 · CRMLS</div>
+          </div>
+        </a>
+      </div>
+      <p class="lst-mls" data-es="Listado por Erika Gomez, Century 21 Masters. Información del MLS considerada confiable pero no garantizada.">Listed by Erika Gomez, Century 21 Masters. MLS information deemed reliable but not guaranteed.</p>
     </div>
   </section>
 
