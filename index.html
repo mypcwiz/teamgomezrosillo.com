@@ -12,6 +12,8 @@
 <meta property="og:url" content="https://teamgomezrosillo.com/">
 <meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Team Gomez-Rosillo — Century 21 Masters",
 "url":"https://teamgomezrosillo.com","telephone":"+1-323-308-5768","email":"carlos@teamgomezrosillo.com",
@@ -41,8 +43,9 @@
   header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.96); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
   .nav { display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
   .brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
-  .brand-text b { display:block; font-family:Georgia,serif; color:var(--navy); font-size:20px; line-height:1.1; }
-  .brand-text span { font-size:11px; letter-spacing:.12em; color:var(--burg); font-weight:700; }
+  .brand img { display:block; height:50px; width:auto; }
+  .brand-c21 { border-left:1px solid var(--line); padding-left:12px; margin-left:4px; font-size:11px; line-height:1.3; letter-spacing:.08em; color:var(--muted); font-weight:700; }
+  @media (max-width:520px) { .brand-c21 { display:none; } .brand img { height:42px; } }
   .links { display:flex; align-items:center; gap:22px; }
   .links a { text-decoration:none; font-weight:600; color:var(--navy); font-size:15px; }
   .links a:hover { color:var(--burg); }
@@ -109,7 +112,8 @@
   .agents { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
   @media (max-width:760px) { .agents { grid-template-columns:1fr; } }
   .agent { border:1px solid var(--line); border-radius:18px; padding:26px; display:flex; gap:20px; align-items:flex-start; }
-  .avatar { width:84px; height:84px; flex:none; border-radius:50%; background:var(--navy); color:var(--gold); display:flex; align-items:center; justify-content:center; font:700 28px Georgia,serif; border:3px solid var(--gold); }
+  .avatar { width:96px; height:96px; flex:none; border-radius:50%; background:var(--navy); color:var(--gold); display:flex; align-items:center; justify-content:center; font:700 30px Georgia,serif; border:3px solid var(--gold); box-sizing:border-box; }
+  img.avatar { object-fit:cover; background:#eee; }
   .agent h3 { font-size:24px; margin-bottom:2px; }
   .agent .dre { font-size:13px; color:var(--muted); margin-bottom:10px; }
   .agent .acts { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
@@ -151,9 +155,9 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Team Gomez-Rosillo home">
-      <svg width="46" height="46" viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="33" fill="#0B1F3A"/><path d="M35 12 L58 32 L53 32 L35 17 L17 32 L12 32Z" fill="#BEAF87"/><path d="M19 33 L35 20 L51 33 L51 58 L19 58Z" fill="#fff"/><rect x="30" y="44" width="10" height="14" fill="#0B1F3A"/><path d="M22 44 L29 38 L33 42 L40 35 L37 35 L37 32 L44 32 L44 39 L41 39 L41 37 L33 45 L29 41 L24 46Z" fill="#7A1F2B"/></svg>
-      <span class="brand-text"><b>Team Gomez-Rosillo</b><span>CENTURY 21 MASTERS</span></span>
+    <a class="brand" href="#top" aria-label="Team Gomez-Rosillo Real Estate, home">
+      <img src="/assets/logo-horizontal.svg" alt="Team Gomez-Rosillo Real Estate" width="210" height="50">
+      <span class="brand-c21">CENTURY 21<br>Masters</span>
     </a>
     <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <nav class="links">
@@ -273,7 +277,7 @@
           </div>
         </div>
         <div class="agent">
-          <div class="avatar">CR</div>
+          <img class="avatar" src="/assets/carlos-rosillo.jpg" alt="Carlos Rosillo" width="96" height="96" loading="lazy">
           <div>
             <h3>Carlos Rosillo</h3>
             <div class="dre">DRE# 02078946 · Century 21 Masters</div>
@@ -318,6 +322,7 @@
 <footer>
   <div class="wrap">
     <div>
+      <img src="/assets/logo-horizontal-reversed.svg" alt="Team Gomez-Rosillo Real Estate" width="252" height="60" style="display:block;height:60px;width:auto;margin-bottom:16px">
       <b style="color:#fff">Team Gomez-Rosillo</b> · Century 21 Masters · 7825 Florence Ave, Downey, CA 90240<br>
       Erika Gomez, DRE# 02078945 · Carlos Rosillo, DRE# 02078946<br>
       <span data-es="Los estimados de valor son preparados por agentes con base en ventas comparables disponibles. No son avalúos ni precios de venta garantizados. No pretende solicitar propiedades listadas con otro corredor.">Home value estimates are agent-prepared from available comparable sales. They are not appraisals or guaranteed sale prices. Not intended to solicit properties currently listed with another broker.</span>
