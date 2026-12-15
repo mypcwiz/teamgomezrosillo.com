@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Your Home Worth? | Team Gomez-Rosillo</title>
+<meta name="description" content="Free home value estimate from recent nearby sales. Team Gomez-Rosillo, Century 21 Masters.">
+<meta property="og:image" content="https://teamgomezrosillo.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+  html, body { margin:0; height:100%; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  iframe { position:fixed; inset:0; width:100%; height:100%; border:0; }
+  .fb { max-width:480px; margin:60px auto; padding:20px; text-align:center; color:#0B1F3A; }
+  .fb a { display:block; margin:12px 0; padding:14px; border-radius:10px; background:#7A1F2B; color:#fff; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<script>
+/* Same Lead Hub URL as on the home page. QR codes and ads point here: teamgomezrosillo.com/value?src=<campaign>&lang=es */
+var HUB_URL = "";
+(function () {
+  var p = new URLSearchParams(location.search);
+  var src = (p.get('src') || 'value-page').replace(/[^\w.\-]/g, '').slice(0, 60);
+  var lang = (p.get('lang') || navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+  if (HUB_URL) {
+    var u = HUB_URL + '?src=' + encodeURIComponent(src) + '&lang=' + lang + (p.get('addr') ? '&addr=' + encodeURIComponent(p.get('addr')) : '');
+    var f = document.createElement('iframe'); f.title = 'Home Valuation'; f.src = u; document.body.appendChild(f);
+  } else {
+    document.body.innerHTML = '<div class="fb"><h1>' + (lang === 'es' ? '¿Cuánto vale su casa?' : 'What’s your home worth?') + '</h1><p>' +
+      (lang === 'es' ? 'Llámenos para su valuación gratis.' : 'Call us for your free home valuation.') +
+      '</p><a href="tel:+13233085768">Carlos Rosillo · (323) 308-5768</a><a href="tel:+13236462758">Erika Gomez · (323) 646-2758</a>' +
+      '<p style="font-size:13px;color:#5F6368">Team Gomez-Rosillo · Century 21 Masters · DRE# 02078945 · DRE# 02078946</p></div>';
+  }
+})();
+</script>
+</body>
+</html>
