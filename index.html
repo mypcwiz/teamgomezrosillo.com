@@ -44,8 +44,9 @@
   .nav { display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
   .brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
   .brand img { display:block; height:50px; width:auto; }
-  .brand-c21 { border-left:1px solid var(--line); padding-left:12px; margin-left:4px; font-size:11px; line-height:1.3; letter-spacing:.08em; color:var(--muted); font-weight:700; }
-  @media (max-width:520px) { .brand-c21 { display:none; } .brand img { height:42px; } }
+  .brand img.brand-c21 { height:16px; width:auto; border-left:1px solid var(--line); padding-left:14px; margin-left:6px; box-sizing:content-box; }
+  @media (max-width:980px) { .brand img.brand-c21 { display:none; } }
+  @media (max-width:520px) { .brand img { height:42px; } }
   .links { display:flex; align-items:center; gap:22px; }
   .links a { text-decoration:none; font-weight:600; color:var(--navy); font-size:15px; }
   .links a:hover { color:var(--burg); }
@@ -157,7 +158,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Team Gomez-Rosillo Real Estate, home">
       <img src="/assets/logo-horizontal.svg" alt="Team Gomez-Rosillo Real Estate" width="210" height="50">
-      <span class="brand-c21">CENTURY 21<br>Masters</span>
+      <img class="brand-c21" src="/assets/c21-masters-grey.png" alt="Century 21 Masters" width="198" height="16">
     </a>
     <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <nav class="links">
@@ -264,7 +265,7 @@
       <div class="team-photo" id="teamPhoto" hidden><img src="/assets/team-photo.png" alt="Erika Gomez and Carlos Rosillo" onload="document.getElementById('teamPhoto').hidden=false" onerror="this.remove()"></div>
       <div class="agents">
         <div class="agent">
-          <div class="avatar">EG</div>
+          <img class="avatar" src="/assets/erika-gomez.jpg" alt="Erika Gomez" width="96" height="96" loading="lazy">
           <div>
             <h3>Erika Gomez</h3>
             <div class="dre">DRE# 02078945 · Century 21 Masters</div>
@@ -322,7 +323,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <img src="/assets/logo-horizontal-reversed.svg" alt="Team Gomez-Rosillo Real Estate" width="252" height="60" style="display:block;height:60px;width:auto;margin-bottom:16px">
+      <img src="/assets/logo-horizontal-reversed.svg" alt="Team Gomez-Rosillo Real Estate" width="252" height="60" style="display:inline-block;height:60px;width:auto;margin:0 22px 16px 0;vertical-align:middle"><img src="/assets/c21-masters-white.png" alt="Century 21 Masters" width="248" height="20" style="display:inline-block;height:20px;width:auto;margin-bottom:16px;vertical-align:middle;opacity:.9"><br>
       <b style="color:#fff">Team Gomez-Rosillo</b> · Century 21 Masters · 7825 Florence Ave, Downey, CA 90240<br>
       Erika Gomez, DRE# 02078945 · Carlos Rosillo, DRE# 02078946<br>
       <span data-es="Los estimados de valor son preparados por agentes con base en ventas comparables disponibles. No son avalúos ni precios de venta garantizados. No pretende solicitar propiedades listadas con otro corredor.">Home value estimates are agent-prepared from available comparable sales. They are not appraisals or guaranteed sale prices. Not intended to solicit properties currently listed with another broker.</span>
