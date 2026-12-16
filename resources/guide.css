@@ -52,6 +52,15 @@ a { color:var(--burg); }
 .card { border:1px solid var(--line); border-top:5px solid var(--burg); border-radius:14px; padding:22px; }
 .card h2 { font-size:22px; } .card h2 a { color:var(--navy); text-decoration:none; }
 .card p { margin:0 0 10px; color:var(--muted); } .card .links { font-weight:700; margin:0; }
+.guide-gate { background:var(--cream); border:1px solid var(--line); border-radius:14px; padding:16px; margin-top:14px; }
+.gate-form { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.gate-form label { font-weight:700; color:var(--navy); font-size:15px; width:100%; }
+.gate-form input[type=email] { padding:11px 12px; border:1.5px solid var(--line); border-radius:10px; font-size:16px; flex:1; min-width:180px; background:#fff; }
+.gate-form button { background:var(--burg); color:#fff; border:0; border-radius:24px; padding:11px 18px; font-weight:700; font-size:15px; cursor:pointer; }
+.gate-form small { width:100%; color:var(--muted); }
+.gate-done { margin:0; color:var(--ink); }
+.gate-done a { display:inline-block; margin-top:8px; background:var(--gold); color:var(--navy); border-radius:24px; padding:11px 18px; font-weight:700; text-decoration:none; font-size:15px; }
+@media print { .guide-gate { display:none; } }
 footer { background:#071528; color:#aab5c5; font-size:13px; padding:26px 0; margin-top:10px; }
 footer p { margin:0 0 8px; } .eho { display:flex; gap:8px; align-items:center; }
 .printfoot { display:none; }
