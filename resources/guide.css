@@ -52,6 +52,16 @@ a { color:var(--burg); }
 .card { border:1px solid var(--line); border-top:5px solid var(--burg); border-radius:14px; padding:22px; }
 .card h2 { font-size:22px; } .card h2 a { color:var(--navy); text-decoration:none; }
 .card p { margin:0 0 10px; color:var(--muted); } .card .links { font-weight:700; margin:0; }
+.podcast { grid-column:1/-1; }
+.podcast .eps { list-style:none; margin:0 0 14px; padding:0; }
+.podcast .eps li { padding:8px 0; border-bottom:1px solid var(--line); }
+.podcast .eps li:last-child { border-bottom:0; }
+.podcast .eps a { color:var(--navy); font-weight:700; text-decoration:none; }
+.podcast .eps a:hover { color:var(--burg); }
+.podcast .ep-n { color:var(--burg); font-weight:700; text-transform:uppercase; font-size:12px; letter-spacing:.06em; display:block; }
+.podcast .listen { display:flex; flex-wrap:wrap; gap:10px; margin:0; }
+.podcast .listen a { border:2px solid var(--burg); color:var(--burg); border-radius:24px; padding:9px 16px; font-weight:700; text-decoration:none; font-size:15px; }
+.podcast .listen a:first-child { background:var(--burg); color:#fff; }
 .guide-gate { background:var(--cream); border:1px solid var(--line); border-radius:14px; padding:16px; margin-top:14px; }
 .gate-form { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
 .gate-form label { font-weight:700; color:var(--navy); font-size:15px; width:100%; }
