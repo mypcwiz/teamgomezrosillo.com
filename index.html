@@ -258,7 +258,8 @@
   /* areas */
   #areas { background:var(--cream); }
   .chips { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
-  .chips span { background:#fff; border:1px solid var(--line); border-radius:30px; padding:10px 18px; font-weight:600; color:var(--navy); }
+  .chips span, .chips a { background:#fff; border:1px solid var(--line); border-radius:30px; padding:10px 18px; font-weight:600; color:var(--navy); text-decoration:none; }
+  .chips a:hover { border-color:var(--burgundy,#6B1229); color:var(--burgundy,#6B1229); }
 
   /* contact */
   #contact { background:var(--navy); color:#fff; }
@@ -484,7 +485,14 @@ src="https://www.facebook.com/tr?id=1260411586787791&ev=PageView&noscript=1"
         <h2 data-es="Tasas de hoy, actualizadas a diario">Today's rates, updated daily</h2>
         <p class="muted" data-es="Promedios nacionales en vivo de Mortgage News Daily. Su tasa real depende de su crédito, enganche y la propiedad — pregúntenos y le conectamos con un prestamista local de confianza.">Live national averages from Mortgage News Daily. Your actual rate depends on your credit, down payment, and the property — ask us and we'll connect you with a trusted local lender.</p>
       </div>
-      <div style="display:flex;justify-content:center;max-width:100%;overflow-x:auto;padding:6px 0">
+      <style>
+        .mnd-scale{width:500px;max-width:100%;margin:0 auto}
+        @media (max-width:539px){
+          .mnd-scale{width:calc(100vw - 40px);height:calc(340px * (100vw - 40px) / 500)}
+          .mnd-scale .mnd-rates-widget{transform-origin:top left;transform:scale(calc((100vw - 40px) / 500))}
+        }
+      </style>
+      <div class="mnd-scale">
 <div class="mnd-rates-widget" style="width: 500px; height: 340px; font-size: 12px; ">
     <div class="w-header" style="text-align: center; padding:4px 0;background-color: #6B1229; color: #FFFFFF;"> <a href="https://www.mortgagenewsdaily.com/mortgage-rates" target="_blank" style="color: #FFFFFF;text-decoration:none;">Today&#x27;s Mortgage Rates</a></div>
     <iframe src="//widgets.mortgagenewsdaily.com/widget/f/rates?t=large&sn=false&c=6B1229&u=&cbu=&w=498&h=290" width="500" height="290" frameborder="0" scrolling="no" style="border: solid 1px #6B1229; border-width: 0 1px;box-sizing:border-box;width:500px;height:290px;display:block;" title="Daily mortgage rates from Mortgage News Daily" loading="lazy"></iframe>
@@ -586,7 +594,7 @@ src="https://www.facebook.com/tr?id=1260411586787791&ev=PageView&noscript=1"
       <h2 data-es="Sur de California, empezando en Downey">Southern California, starting in Downey</h2>
       <p class="muted" style="max-width:640px;margin-bottom:26px" data-es="Los condados de Los Ángeles, Orange, Riverside y San Bernardino, con enfoque en el sureste del condado de Los Ángeles.">Los Angeles, Orange, Riverside and San Bernardino counties, with a focus on Southeast LA County.</p>
       <div class="chips">
-        <span>Downey</span><span>Bellflower</span><span>Whittier</span><span>Norwalk</span><span>Lakewood</span><span>South Gate</span><span>Pico Rivera</span><span>Commerce</span><span data-es="y más">and more</span>
+        <a href="/downey/">Downey</a><a href="/bellflower/">Bellflower</a><a href="/whittier/">Whittier</a><a href="/norwalk/">Norwalk</a><a href="/lakewood/">Lakewood</a><a href="/cerritos/">Cerritos</a><a href="/paramount/">Paramount</a><a href="/south-gate/">South Gate</a><a href="/lynwood/">Lynwood</a><a href="/huntington-park/">Huntington Park</a><a href="/pico-rivera/">Pico Rivera</a><a href="/bell/">Bell</a><span>Commerce</span><span data-es="y más">and more</span>
       </div>
     </div>
   </section>
